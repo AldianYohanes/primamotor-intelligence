@@ -4,6 +4,8 @@
 
 Inventory, point-of-sale, and a **multi-agent chat assistant that runs entirely on the user's own GPU** for a small Volvo spare-parts workshop (Prima Motor). Built for an undergraduate thesis in Informatics. [Bahasa Indonesia](README.id.md)
 
+**Live demo:** https://primamotor-intelligence.vercel.app · **User manual (Indonesian):** [docs/MANUAL.md](docs/MANUAL.md)
+
 ## Why it matters
 
 A small shop has two stock locations (store and warehouse), a few staff, and no budget for LLM API bills. It also should not send its stock and sales data to a third party. Stokgent runs a small open-weight language model in the browser through WebGPU, so:
