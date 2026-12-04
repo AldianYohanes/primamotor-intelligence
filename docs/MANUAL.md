@@ -31,6 +31,10 @@ Tanya atau catat stok dengan bahasa sehari-hari. Model bahasa jalan di browser k
 - **Stop** atau tombol Esc menghentikan jawaban. **Percakapan Baru** memulai obrolan baru, **Riwayat** membuka obrolan lama.
 - Tanpa internet, cek stok memakai data tersimpan. Mencatat perubahan stok butuh internet.
 
+![Asisten Stok menjawab pertanyaan stok](screenshots/chat-answer.png)
+
+![Konfirmasi PIN sebelum stok berubah](screenshots/chat-pin-confirm.png)
+
 ## 3. Kasir (POS) — `/pos`
 1. Pilih lokasi (Toko atau Gudang).
 2. Cari produk di kolom pencarian (nama, nomor part, atau scan barcode; pintasan F2 atau `/`), lalu tambahkan ke keranjang.
@@ -42,14 +46,19 @@ Tanya atau catat stok dengan bahasa sehari-hari. Model bahasa jalan di browser k
 - **Buka Shift**: isi **Kas Awal (Rp)**, lalu **Buka Shift**.
 - **Tutup Shift (Z Report)**: isi **Kas Fisik Dihitung (Rp)**, lalu **Konfirmasi Tutup**. Shift yang sudah ditutup tidak bisa dibuka lagi.
 
+<img src="screenshots/pos-cart.png" alt="Keranjang kasir" width="260">
+
 Detail aturan POS ada di [POS_README.md](../POS_README.md).
 
 ## 4. Portal Admin — `/admin` (Owner dan Super Admin)
+![Dasbor Portal Admin](screenshots/admin-dashboard.jpg)
+
 Menu samping: Dashboard, Produk, Stok per Lokasi, Saran Belanja Ulang, Lokasi, Supplier, Staf, Stock Opname, Riwayat Penjualan, Riwayat Shift Kasir, Pelanggan Piutang, Review Bon, Laporan, Riwayat Aksi Agent, Notifikasi, Model Mobil. Super Admin juga melihat Tenant.
 
 | Tugas | Caranya |
 |---|---|
 | Lihat stok | **Stok per Lokasi**, lalu **Kartu stok** per barang. Filter **Hanya stok menipis**. |
+| Koreksi stok | **Stok per Lokasi**, tombol **Ubah Stok** pada baris barang. Isi **Jumlah baru** (bilangan bulat, tidak boleh di bawah jumlah yang ditahan) dan **Alasan** (wajib), lalu **Simpan**. Tidak minta PIN. Selisih ditampilkan sebelum disimpan. |
 | Stock opname | **Stock Opname**: pilih produk dan lokasi, isi **Jumlah Hasil Hitung Fisik**, catatan (opsional), lalu **Catat Hasil Opname**. |
 | Barang masuk/keluar/pindah | Lewat Asisten Stok (bagian 2), bukan lewat Portal Admin. |
 | Belanja ulang | **Saran Belanja Ulang**: **Sudah dipesan**, **Abaikan**, atau **Tandai dilihat**. |

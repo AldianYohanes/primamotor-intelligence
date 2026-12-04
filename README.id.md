@@ -4,6 +4,8 @@
 
 Aplikasi stok dan kasir untuk bengkel Prima Motor (spesialis Volvo), dengan asisten chat multi-agent yang berjalan di browser. Dibuat untuk skripsi S1 Teknik Informatika.
 
+**Demo langsung:** https://primamotor-intelligence.vercel.app · **Manual pemakaian:** [docs/MANUAL.md](docs/MANUAL.md)
+
 - **Stok dua lokasi** (Toko dan Gudang): cek stok, kartu stok per barang, transfer, stock opname, saran belanja ulang.
 - **Kasir (POS)**: shift, penjualan, pembayaran terpisah, pelanggan, garansi, struk.
 - **Asisten chat** (`/chat`): Router memilih Query Agent (cek stok, tren penjualan) atau Transaction Agent (barang masuk, keluar, pindah). Model bahasa (WebLLM; tingkat Saga = Qwen2.5-3B bawaan, Ballad = Qwen3-1.7B, Tanka = Qwen3.5-0.8B, otomatis turun bila GPU kurang) berjalan di GPU perangkat, jadi data stok tidak dikirim ke layanan LLM luar. Semua perubahan stok dari chat harus dikonfirmasi PIN staf.
